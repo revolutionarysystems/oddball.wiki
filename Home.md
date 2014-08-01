@@ -1,5 +1,5 @@
 Welcome to the odDball wiki!
 
-[[What is odDball|WhatIsOddball]]
+[[What is odDball?|WhatIsOddball]]
 
 [[odDball REST interface|OddballRest]]

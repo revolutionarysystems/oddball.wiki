@@ -19,10 +19,10 @@ Tags may be constucted as {prefix}.{tag}, for example `device.tablet`, which hel
 
 In the rule files, this may be written as:
 
-`[device]
+>`[device]`
 
-tablet:{rule for tablet}
+>`tablet:{rule for tablet}`
 
-laptop:{rule for laptop}
+>`laptop:{rule for laptop}`
 
 etc`

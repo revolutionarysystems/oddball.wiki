@@ -7,4 +7,4 @@ The REST interface is based around ruleSets.  A ruleSet is a set of rules (surpr
 
 > This rule examines the input message, and if the contents of the userAgent property of the browser object match the string shown, then oddDall will tag the message as "YahooSlurp".
 
-> `YahooSlurp:{"browser.userAgent" : "Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)" }
+> `YahooSlurp:{"browser.userAgent" : "Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)" }`

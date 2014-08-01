@@ -45,7 +45,7 @@ Path Parameters:
 Query Parameters:
 - transformer: controls how the result of the find is returned.
 - prefix: the tag prefix for which you want to find rules.
-- source: the source of rules (`config`, for rules hand-configured or `added`, for learned rules).
+- source: the source of rules (`config`, for rules hand-configured or `inserted`, for learned rules).
 
 ------------------------
 **saveRules**
@@ -58,7 +58,7 @@ Path Parameters:
 Query Parameters:
 - transformer: controls how the result of the find is returned.
 - prefix: the tag prefix for which you want to find rules.
-- source: the source of rules (`config`, for rules hand-configured or `added`, for learned rules).
+- source: the source of rules (`config`, for rules hand-configured or `inserted`, for learned rules).
 
 Rules will be saved in a file constructed as {ruleSet}.{prefix}.{source}.  If either prefix or source is null, "ALL" will be used in the file name.
 

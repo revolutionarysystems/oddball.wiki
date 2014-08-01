@@ -12,3 +12,17 @@ A ruleSet is a set of rules (surprise!) each of which is applied to an incoming 
 > This rule examines the input message, and if the contents of the userAgent property of the browser object match the string shown, then oddDall will tag the message as "YahooSlurp".
 
 > `YahooSlurp:{"browser.userAgent" : "Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)" }`
+
+Prefixes
+--------
+Tags may be constucted as {prefix}.{tag}, for example `device.tablet`, which helps to organise tags.
+
+In the rule files, this may be written as:
+
+`[device]
+
+tablet:{rule for tablet}
+
+laptop:{rule for laptop}
+
+etc`

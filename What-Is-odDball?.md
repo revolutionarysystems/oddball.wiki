@@ -1,6 +1,6 @@
 What is odDball?
 ================
-odDball is a tool (at this time in an early development stage) for performing pattern analysis on streams or sets of data items.  It is in the first place most concerned with identifying anomalies ("odDballs") within data sets.  Of course, to identify what is abnormal, you need to have some sense of what is normal.  So odDball is also very interested in  classifying and characterising data into categories of interest (or in odDball terms "tagging cases and then looking in the bins").  In this way odDball becomes is a tool for understanding your dataset.
+odDball is a tool (at this time in an early development stage) for performing pattern analysis on streams or sets of data items.  It is in the first place most concerned with identifying anomalies ("odDballs") within data sets.  Of course, to identify what is abnormal, you need to have some sense of what is normal.  So odDball is also very useful for in classifying and characterising "normal" data into categories of interest (or in odDball terms "tagging cases and then looking in the bins").  In this way odDball becomes is a tool for understanding your dataset.
 
 odDball will pick up anomalies in the raw data submitted, but can also pick up anomalies in patterns of data.
 

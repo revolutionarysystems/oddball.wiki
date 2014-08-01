@@ -22,7 +22,7 @@ Query Parameters:
 ------------------------
 **findCases**
 
-`/{ruleSet}/case/`
+GET `/{ruleSet}/case/`
 
 Path Parameters:
 - ruleSet: the name of the rule set (or sets, you can have a comma-separated list) for which you want to find cases.
@@ -34,7 +34,7 @@ Query Parameters:
 ------------------------
 **showRules**
 
-`/{ruleSet}/rule/`
+GET `/{ruleSet}/rule/`
 
 Path Parameters:
 - ruleSet: the name of the rule set.
@@ -47,7 +47,7 @@ Query Parameters:
 ------------------------
 **saveRules**
 
-`/{ruleSet}/rule/save`
+GET `/{ruleSet}/rule/save`
 
 Path Parameters:
 - ruleSet: the name of the rule set.
@@ -59,3 +59,19 @@ Query Parameters:
 
 Rules will be saved in a file constructed as {ruleSet}.{prefix}.{source}.  If either prefix or source is null, "ALL" will be used in the file name.
 
+------------------------
+**insertRule**
+
+POST `/{ruleSet}/rule`
+
+Add a rule.
+
+Path Parameters:
+- ruleSet: the name of the rule set.
+
+Query Parameters:
+- label: The tag for the rule.
+- prefix: the tag prefix for the rule.
+- rule: The string to be matched (how it is matched depends on the rule set type)
+
+Rules added in this way will be given a source of "inserted", and will be transient, unless explicitly saved.

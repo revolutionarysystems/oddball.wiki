@@ -9,6 +9,7 @@ The REST interface is based around a couple of key concepts:
 REST interface functions
 ------------------------
 **findCases**
+
 `/{ruleSet}/case/`
 
 Path Parameters:
@@ -17,3 +18,43 @@ Path Parameters:
 Query Parameters:
 - account: the accountId for which you want to find cases.
 - transformer: controls how the result of the find is returned.
+
+------------------------
+**findCases**
+
+`/{ruleSet}/case/`
+
+Path Parameters:
+- ruleSet: the name of the rule set (or sets, you can have a comma-separated list) for which you want to find cases.
+
+Query Parameters:
+- account: the accountId for which you want to find cases.
+- transformer: controls how the result of the find is returned.
+------------------------
+**showRules**
+
+`/{ruleSet}/rule/`
+
+Path Parameters:
+- ruleSet: the name of the rule set.
+
+Query Parameters:
+- transformer: controls how the result of the find is returned.
+- prefix: the tag prefix for which you want to find rules.
+- source: the source of rules (`config`, for rules hand-configured or `added`, for learned rules).
+
+------------------------
+**saveRules**
+
+`/{ruleSet}/rule/save`
+
+Path Parameters:
+- ruleSet: the name of the rule set.
+
+Query Parameters:
+- transformer: controls how the result of the find is returned.
+- prefix: the tag prefix for which you want to find rules.
+- source: the source of rules (`config`, for rules hand-configured or `added`, for learned rules).
+
+Rules will be saved in a file constructed as {ruleSet}.{prefix}.{source}.  If either prefix or source is null, "ALL" will be used in the file name.
+

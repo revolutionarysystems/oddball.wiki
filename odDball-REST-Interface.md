@@ -2,9 +2,12 @@ odDball REST interface
 ======================
 
 The REST interface is based around a couple of key concepts: 
-- Rule Sets: Read more about Rule Sets [[here|Rule Sets]].
+- Rule Sets: Read more about Rule Sets [[here|Rule Sets]]
 - Cases: Individual submissions to odDball
 - Accounts: Rules and cases can be segregated by account
+- Users: a user is a source of cases (typically a system user)
+- Session: a session is a grouping of cases from a single user
+- Episode: a series of cases from a single user or session (you can define user episodes or session episodes)
 
 REST interface functions
 ------------------------

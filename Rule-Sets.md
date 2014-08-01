@@ -15,7 +15,7 @@ A ruleSet is a set of rules (surprise!) each of which is applied to an incoming 
 
 Prefixes
 --------
-Tags may be constucted as {prefix}.{tag}, for example `device.tablet`, which helps to organise tags.
+Tags may be constructed as {prefix}.{tag}, for example `device.tablet`, which helps to organise tags.
 
 In the rule files, this may be written as:
 
@@ -25,4 +25,4 @@ In the rule files, this may be written as:
 
 >`laptop:{rule for laptop}`
 
-etc`
+etc., which will give the tags `device.tablet` and `device.laptop`

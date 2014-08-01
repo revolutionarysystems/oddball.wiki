@@ -30,6 +30,7 @@ Path Parameters:
 Query Parameters:
 - account: the accountId for which you want to find cases.
 - transformer: controls how the result of the find is returned.
+
 ------------------------
 **showRules**
 

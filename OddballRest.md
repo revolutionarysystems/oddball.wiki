@@ -1,6 +1,10 @@
 odDball REST interface
 ======================
 
+The REST interface is based around a couple of key concepts: one of these is Rule Sets.
+
+Read more about Rule Sets [[here|Rule Sets]].
+
 Rule Sets
 ---------
 The REST interface is based around ruleSets.  A ruleSet is a set of rules (surprise!) each of which is applied to an incoming message (case).  If a match is found, then the incoming message is tagged to show which rule matched.  (Currently, 2 rule types are supported, regex rules and json/mongo rules.  Regex rules compare the incoming string to a regular expression and tags if a match is found; json/mongo rules treat the incoming string as json, and use the mongo db query syntax to determine a match).

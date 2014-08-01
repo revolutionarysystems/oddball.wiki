@@ -1,23 +1,17 @@
 odDball REST interface
 ======================
 
-The REST interface is based around a couple of key concepts: one of these is Rule Sets.
+The REST interface is based around a couple of key concepts: 
+- Rule Sets: Read more about Rule Sets [[here|Rule Sets]].
+- Cases: Individual submissions to odDball
+- Accounts: Rules and cases can be segregated by account
 
-Read more about Rule Sets [[here|Rule Sets]].
-
-Rule Sets
----------
-The REST interface is based around ruleSets.  A ruleSet is a set of rules (surprise!) each of which is applied to an incoming message (case).  If a match is found, then the incoming message is tagged to show which rule matched.  (Currently, 2 rule types are supported, regex rules and json/mongo rules.  Regex rules compare the incoming string to a regular expression and tags if a match is found; json/mongo rules treat the incoming string as json, and use the mongo db query syntax to determine a match).
-
-> **regex example**: 
-
-> This rule examines the input message content, and if it matches the regex string then it will tag the message as "diplomatic".  (This will match registration numbers of diplomatic vehicles in the UK.)
-
->`diplomatic:\d{3}\s?[DX]\s?\d{3}`
-
-
-> **json/mongo example**: 
-
-> This rule examines the input message, and if the contents of the userAgent property of the browser object match the string shown, then oddDall will tag the message as "YahooSlurp".
-
-> `YahooSlurp:{"browser.userAgent" : "Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)" }`
+REST interface functions
+------------------------
+**findCases**
+`/{ruleSet}/case/`
+Path Parameters:
+- ruleSet: the name of the rule set (or sets, you can have a comma-separated list) for which you want to find cases.
+Query Parameters:
+- account: the accountId for which you want to find cases.
+- transformer: controls how the result of the find is returned.

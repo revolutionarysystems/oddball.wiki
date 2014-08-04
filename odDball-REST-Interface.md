@@ -78,3 +78,35 @@ Query Parameters:
 - rule: The string to be matched (how it is matched depends on the rule set type)
 
 Rules added in this way will be given a source of "inserted", and will be transient, unless explicitly saved.
+
+------------------------
+**findDistinctSessionId**
+
+POST `/{ruleSet}/rule`
+
+Retrieve all distinct sessionId's for the ruleSet, within the constraints of the other parameters.
+
+Path Parameters:
+- ruleSet: the name of the rule set.
+
+Query Parameters:
+- account: the accountId for which you want to find sessionIds.
+- recent: A numerical value, giving a period in minutes to find sessionIds.
+- transformer: the name of a jsont (JSON Transformer) to apply to the result.
+
+------------------------
+**findDistinctSessionId**
+
+POST `/{ruleSet}/sessionId/{sessionId}`
+
+Retrieve all cases for a specific sessionId's for the ruleSet, within the constraints of the other parameters.
+
+Path Parameters:
+- ruleSet: the name of the rule set.
+
+Query Parameters:
+- account: the accountId for which you want to find cases.
+- *recent: tba*
+- transformer: the name of a jsont (JSON Transformer) to apply to the result.
+
+

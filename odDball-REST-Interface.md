@@ -31,9 +31,7 @@ Path Parameters:
 - ruleSet: the name of the rule set (or sets, you can have a comma-separated list) for which you want to find cases.
 
 Query Parameters:
-- account: the accountId for which you want to find cases.
-- transformer: controls how the result of the find is returned.
-
+- Extensive: see more comprehensive description here : [[odDball Query Retrieval]]:  this details selection, and a variety of post-retrieval processing options - transformation, aggregation and tagging-on-retrieval.
 ------------------------
 **showRules**
 

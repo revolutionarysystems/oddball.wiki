@@ -33,8 +33,7 @@ Path Parameters:
 Query Parameters:
 - see [[odDball Query Retrieval]]
 
-
-Extensive: see more comprehensive description here : [[odDball Query Retrieval]]:  this details selection, and a variety of post-retrieval processing options - transformation, aggregation and tagging-on-retrieval.
+(This details case selection, and a variety of post-retrieval processing options - transformation, aggregation and tagging-on-retrieval.)
 ------------------------
 **showRules**
 

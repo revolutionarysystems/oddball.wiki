@@ -43,3 +43,10 @@ Once the filters have been applied a **distinct** parameter may be used, to get 
 
 For example, to find all values of "location.city" in the last 2 days, use something like: recent=2D&distinct=case.location.city
 
+Note: if "distinct" is used, this will be the basis of the response.  None of the further retrieval processing options described below apply (because, presumably, the list of distinct values was precisely what was wanted).
+
+##Transformer
+
+##Aggregator
+
+##Tagger

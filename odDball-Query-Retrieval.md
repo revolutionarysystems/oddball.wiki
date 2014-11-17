@@ -6,7 +6,7 @@ All of the following options apply to the odDball "case" url (as parameters)
 
 GET `/{ruleSet}/case/`
 
-###Filtering Cases:
+###Filters:
 The following odDball parameters act as filtering clauses. 
 - **account** - restricts cases to those associated with a particular account.  The "_all" value (if permitted by security options) will show cases unrestricted by owner.
 - **recent** - cases timestamped more recently than the **period** given (eg recent=2D means in the most recent 2 days)

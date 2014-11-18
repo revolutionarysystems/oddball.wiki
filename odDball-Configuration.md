@@ -12,8 +12,8 @@
 - Rule Set extensions
 - Transformers
     - Incoming
--- Outgoing
-- - - Default
+    - Outgoing
+        - Default
 - Summary Definitions
 - Processors
 

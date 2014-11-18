@@ -10,12 +10,12 @@
 ###Usage Configuration
 - Rule Sets
 - Rule Set extensions
-- Transformers
+- Transformer Definitions
     - Incoming
     - Outgoing
         - Default
 - Summary Definitions
-- Processors
+- Processor Definitions
 
 
 

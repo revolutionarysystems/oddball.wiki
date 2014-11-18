@@ -26,3 +26,4 @@ The following optional stages apply for retrieval
 
 The last three stages mentioned (transformation, aggregation, and tagging) may be arranged in any order, and if desired, multiple times, into a "processor chain".  A processor chain can be predefined as part of user configuration.  (For example one may wish to aggregate into episodes, tag the episodes, aggregate the episodes into summaries, and then tag the summaries - all in one request).
 
+The entire retrieval process can be processed (in the same request) for each distinct value of any persisted property (for example, for each distinct city in the requested).  The parameter "forEach" governs this, eg "forEach=case.location.city".

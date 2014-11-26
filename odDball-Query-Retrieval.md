@@ -35,6 +35,7 @@ Absolute Times are expressed in terms of milliseconds since January 1, 1970 00:0
 
 Once the filters have been applied, a **selector** parameter may be used, typically to get the most recent case. This simply extracts the latest (or earliest) timestamped cases.
 
+Parameter:
 - **selector** - "latest", "earliest", "latest n", "earliest n" (eg selector=latest 5)
 
 ###Distinct
@@ -48,24 +49,49 @@ Note: if "distinct" is used, this will be the basis of the response.  None of th
 ##Transformer
 
 Any retrieval from oddball can have an outgoing JSONT transformation applied ([[JSONT Syntax]]?)
+Parameter:
 - **transformer** - name of config file to be applied
 
 ##Aggregator
 
-A set of cases retrieved from oddball can be aggregated.  Transformed cases can themselves be aggregated. At the time of writing, these options are available.
+A set of cases retrieved from oddball can be aggregated.  Transformed cases can themselves be aggregated. At the time of writing, these options are available:
+
+Parameter:
 - **aggregator=episode** - treat the cases as events in an episode.  Details available here: [[Episode Aggregator]]
 - **aggregator=summary** - summarise the cases in given time bands using statistical methods.  Details available here: [[Summary Aggregator]]
 
+##Comparator
+
+A comparator takes one or more cases retrieved from odDball, and compares each against a defined reference.  A compared case has an additional tag added to the case, called "comparison".
+
+Parameter:
+- **comparator=summary** - compare the selected cases against dynamically created summaries (created using like the aggregator=summary).  Details available here: [[Summary Comparator]]
+
+Other comparators are envisaged (eg summary-to-summary comparators).
+
 ##Tagger
 
-Any cases retrieved from oddball can be tagged (passed through an oddball ruleSet) on retrieval. Additionally, transformed and aggregated results can themselves be tagged (ie, you can retrieve some cases, transform them, aggregate the transformed cases, and then tag the aggregated cases).  Optionally, these can themselves be persisted into a data stream in oddball.
+Any cases retrieved from odDball can be tagged (passed through an odDball ruleSet) on retrieval. Additionally, transformed, aggregated or compared results can themselves be tagged (ie, you can retrieve some cases, transform them, aggregate the transformed cases, and then tag the aggregated cases).  Optionally, these can themselves be persisted into a data stream in oddball.
 
+Parameter:
 - **tagger** - ruleSet name [[Tagger]]
-
-##Comparator
 
 ##ProcessorChain
 
+A processorChain is a parameter that contains a sequence of processor steps.  A processor step may be one of the following:
+- transformer
+- aggregator
+- comparator
+- tagger
+Multiple processor steps of the same kind may be included.  So a chain might transform each retrieved case, tag it, compare it, transform the comparison, and then tag that.
+
+Parameter:
+- **processorChain** - json-formatted array of processor steps [[Processor]]
+
 ##Processor
 
+Using processorChains can be simplified by using a preconfigured chain, held as a json-formatted text file in system config.
+
+Parameter:
+- **processor** - name of a text file containing json-formatted array of processor steps. [[Processor]]
 

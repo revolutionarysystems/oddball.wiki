@@ -22,8 +22,9 @@ The following optional stages apply for retrieval
 - Aggregation: used to assemble many cases into a derived series of aggregated cases, most notably:
 -- Episodes: signals from a single agent or from a single series may form typical patterns, or episodes
 -- Summaries: signals from a given time period may be summarised into a single statistical record for comparison purposes.  Extensive options are available for summarising cases.
-- Tagging:on retrieval, the resulting record may be again put through an odDball tagging engine ruleSet.  In this way derived data streams (like episodes or summaries) may themselves be analysed for odDness.  Optionally, these cases may be persisted as an independent data series.
+- Comparison: used to compare individual cases or episodes (or, envisaged, summaries) against reference datasets (typically summaries based on relevant historical extracts).
+- Tagging: on retrieval, the resulting record may be again put through an odDball tagging engine ruleSet.  In this way derived data streams (like episodes or summaries) may themselves be analysed for odDness.  Optionally, these cases may be persisted as an independent data series.
 
-The last three stages mentioned (transformation, aggregation, and tagging) may be arranged in any order, and if desired, multiple times, into a "processor chain".  A processor chain can be predefined as part of user configuration.  (For example one may wish to aggregate into episodes, tag the episodes, aggregate the episodes into summaries, and then tag the summaries - all in one request).
+The last three stages mentioned (transformation, aggregation, comparison and tagging) may be arranged in any order, and if desired, multiple times, into a "processor chain".  A processor chain can be predefined as part of user configuration.  (For example one may wish to aggregate into episodes, tag the episodes, aggregate the episodes into summaries, and then tag the summaries - all in one request).
 
 The entire retrieval process can be processed (in the same request) for each distinct value of any persisted property (for example, for each distinct city in the requested).  The parameter "forEach" governs this, eg "forEach=case.location.city".

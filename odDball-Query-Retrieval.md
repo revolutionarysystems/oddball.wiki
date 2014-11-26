@@ -49,6 +49,7 @@ Note: if "distinct" is used, this will be the basis of the response.  None of th
 ##Transformer
 
 Any retrieval from oddball can have an outgoing JSONT transformation applied ([[JSONT Syntax]]?)
+
 Parameter:
 - **transformer** - name of config file to be applied
 

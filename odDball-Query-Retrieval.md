@@ -47,8 +47,25 @@ Note: if "distinct" is used, this will be the basis of the response.  None of th
 
 ##Transformer
 
+Any retrieval from oddball can have an outgoing JSONT transformation applied ([[JSONT Syntax]]?)
+- **transformer** - name of config file to be applied
+
 ##Aggregator
+
+A set of cases retrieved from oddball can be aggregated.  Transformed cases can themselves be aggregated. At the time of writing, these options are available.
+- **aggregator=episode** - treat the cases as events in an episode.  Details available here: [[Episode Aggregator]]
+- **aggregator=summary** - summarise the cases in given time bands using statistical methods.  Details available here: [[Summary Aggregator]]
 
 ##Tagger
 
+Any cases retrieved from oddball can be tagged (passed through an oddball ruleSet) on retrieval. Additionally, transformed and aggregated results can themselves be tagged (ie, you can retrieve some cases, transform them, aggregate the transformed cases, and then tag the aggregated cases).  Optionally, these can themselves be persisted into a data stream in oddball.
+
+- **tagger** - ruleSet name [[Tagger]]
+
 ##Comparator
+
+##ProcessorChain
+
+##Processor
+
+

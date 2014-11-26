@@ -50,3 +50,5 @@ Note: if "distinct" is used, this will be the basis of the response.  None of th
 ##Aggregator
 
 ##Tagger
+
+##Comparator

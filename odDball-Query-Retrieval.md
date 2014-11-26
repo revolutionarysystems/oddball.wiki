@@ -10,7 +10,7 @@ GET `/{ruleSet}/case/`
 The following odDball parameters act as filtering clauses. 
 - **account** - restricts cases to those associated with a particular account.  The "_all" value (if permitted by security options) will show cases unrestricted by owner.
 - **recent** - cases timestamped more recently than the **period** given (eg recent=2D means in the most recent 2 days)
-- **ago** - cases timestamped earlier than than the **period** given (eg ago=14D means older than 4 days ago)
+- **ago** - cases timestamped earlier than than the **period** given (eg ago=14D means older than 14 days ago)
 - **since** - cases more recent than the explicit **time** given (eg since = 1416225600000 means after that time)
 - **before** - cases less recent than the explicit **time** given (eg before = 1416225600000 means before that time)
 - **series** / sessionId - cases from a specific series (or equivalently, sessionId)

@@ -67,11 +67,9 @@ To use a summary aggregator: set the following parameters in a call to the {Rule
 Examples:
 
 Select 8 hrs of activity from the LogBase ruleSet and summarise according to logSummary definition, for hourly periods, on the hour.  The most recent hour will be a partial hour.
-`{host}/oddball-service/LogBase/case?recent=8h&aggregator=summary&summaryDefinition=logSummary&align=clock&periodDivision=1h`
 
-Select 8 hrs of activity from the LogBase ruleSet and summarise according to logSummary definition, for hourly periods, on the hour.  The most recent hour will be a partial hour.
 `{host}/oddball-service/LogBase/case?recent=8h&aggregator=summary&summaryDefinition=logSummary&align=clock&periodDivision=1h`
 
 Select 2 days of activity from the ECBase ruleSet and summarise according to baseSummary definition, for one-day periods, breaking at midnight.  The first and last summaries will be partial summaries (unless the summary occurs at exactly midnight).
 
-'{host}/oddball-service/ECBase/case?recent=2D&aggregator=summary&summaryDefinition=baseSummary&align=clock&periodDivision=1D&account={accountId}'
+`{host}/oddball-service/ECBase/case?recent=2D&aggregator=summary&summaryDefinition=baseSummary&align=clock&periodDivision=1D&account={accountId}`

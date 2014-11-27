@@ -31,7 +31,7 @@ For each property we specify:
 
 - source: which property of the case is to be used
 
-- treatment: the treatment to be applied to the case
+- treatment: the treatment to be applied to the property
 
 As can be seen, "collate" is the most common.  
 

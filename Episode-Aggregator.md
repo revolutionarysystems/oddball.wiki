@@ -28,11 +28,11 @@ To be properly aggregated, the following properties must be present on the cases
 The following odDball request might return 4 events selected in a specific time window:
 
 
-####Request
-{host}/oddball-service/LogBase/case?since=1417096794632&before=1417097397196
+####Request (without aggregator)
+`{host}/oddball-service/LogBase/case?since=1417096794632&before=1417097397196`
 
 ####Unaggregated
-[
+`[
     {
         "caseTime": {
             "display": "Thu Nov 27 13:59:50 GMT 2014",
@@ -183,12 +183,12 @@ The following odDball request might return 4 events selected in a specific time 
             "code.odDball"
         ]
     }
-]
+]`
 
 ####Aggregated
 Pushed through the episode aggregator, we get:
 
-[
+`[
     {
         "owner": "log",
         "duration": "1200",
@@ -211,7 +211,7 @@ Pushed through the episode aggregator, we get:
         ],
         "status": "closed"
     }
-]
+]`
 
 Note: 
 

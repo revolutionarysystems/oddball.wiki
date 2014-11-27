@@ -32,186 +32,186 @@ The following odDball request might return 4 events selected in a specific time 
 `{host}/oddball-service/LogBase/case?since=1417096794632&before=1417097397196`
 
 ####Unaggregated
-`[
-    {
-        "caseTime": {
-            "display": "Thu Nov 27 13:59:50 GMT 2014",
-            "hod": "13",
-            "dow": "5"
-        },
-        "ruleSet": "LogBase",
-        "_id": "54772e5a6d9f13dcec9fd027",
-        "derived": {
-            "code": "E",
-            "state": "oddballCull"
-        },
-        "case": {
-            "owner": "test",
-            "agent": "ID-Andrew-Zoo",
-            "method": "log",
-            "level": "INFO",
-            "line": "176",
-            "thread": "Camel (camel-2) thread #0 - timer://cull-oddball",
-            "message": "eventName = oddballCull, routeId = route1, breadcrumbId = ID-Andrew-Zoo-60717-1416481188818-1-343, agent = automation, culling start",
-            "trace": "transformed by LogBase.incoming.json",
-            "routeId": "route1",
-            "breadcrumbId": "ID-Andrew-Zoo-60717-1416481188818-1-343",
-            "series": "60717-1416481188818-1-343",
-            "fingerprint": "org.apache.camel.util.CamelLogger#log:176",
-            "eventName": "oddballCull",
-            "time": 1417096790579,
-            "class": "org.apache.camel.util.CamelLogger",
-            "remainder": "agent = automation, culling start",
-            "timestamp": "27 Nov 2014 13:59:50.579"
-        },
-        "timestamp": "1417096794632",
-        "tags": [
-            "state.oddballCull",
-            "code.E"
-        ]
-    },
-    {
-        "caseTime": {
-            "display": "Thu Nov 27 13:59:50 GMT 2014",
-            "hod": "13",
-            "dow": "5"
-        },
-        "ruleSet": "LogBase",
-        "_id": "54772e5a6d9f13dcec9fd029",
-        "derived": {
-            "code": "E",
-            "state": "oddballCull"
-        },
-        "case": {
-            "owner": "test",
-            "agent": "ID-Andrew-Zoo",
-            "method": "log",
-            "level": "INFO",
-            "line": "176",
-            "thread": "Camel (camel-2) thread #0 - timer://cull-oddball",
-            "message": "eventName = oddballCull, routeId = route1, breadcrumbId = ID-Andrew-Zoo-60717-1416481188818-1-343, agent = automation, culling end",
-            "trace": "transformed by LogBase.incoming.json",
-            "routeId": "route1",
-            "breadcrumbId": "ID-Andrew-Zoo-60717-1416481188818-1-343",
-            "series": "60717-1416481188818-1-343",
-            "fingerprint": "org.apache.camel.util.CamelLogger#log:176",
-            "eventName": "oddballCull",
-            "time": 1417096790586,
-            "class": "org.apache.camel.util.CamelLogger",
-            "remainder": "agent = automation, culling end",
-            "timestamp": "27 Nov 2014 13:59:50.586"
-        },
-        "timestamp": "1417096794643",
-        "tags": [
-            "state.oddballCull",
-            "code.E"
-        ]
-    },
-    {
-        "caseTime": {
-            "display": "Thu Nov 27 13:59:51 GMT 2014",
-            "hod": "13",
-            "dow": "5"
-        },
-        "ruleSet": "LogBase",
-        "_id": "54772e5a6d9f13dcec9fd02b",
-        "derived": {
-            "code": "odDball",
-            "state": "odDball"
-        },
-        "case": {
-            "owner": "test",
-            "agent": "ID-Andrew-Zoo",
-            "method": "log",
-            "level": "INFO",
-            "line": "176",
-            "thread": "Camel (camel-5) thread #1 - timer://oddball-actions",
-            "message": "eventName = oddballActions, routeId = route6, breadcrumbId = ID-Andrew-Zoo-60717-1416481188818-4-2053, stage = starting action extract",
-            "trace": "transformed by LogBase.incoming.json",
-            "routeId": "route6",
-            "breadcrumbId": "ID-Andrew-Zoo-60717-1416481188818-4-2053",
-            "series": "60717-1416481188818-4-2053",
-            "fingerprint": "org.apache.camel.util.CamelLogger#log:176",
-            "eventName": "oddballActions",
-            "time": 1417096791539,
-            "class": "org.apache.camel.util.CamelLogger",
-            "remainder": "stage = starting action extract",
-            "timestamp": "27 Nov 2014 13:59:51.539"
-        },
-        "timestamp": "1417096794659",
-        "tags": [
-            "*odDball*",
-            "state.odDball",
-            "code.odDball"
-        ]
-    },
-    {
-        "caseTime": {
-            "display": "Thu Nov 27 13:59:51 GMT 2014",
-            "hod": "13",
-            "dow": "5"
-        },
-        "ruleSet": "LogBase",
-        "_id": "54772e5b6d9f13dcec9fd02d",
-        "derived": {
-            "code": "odDball",
-            "state": "odDball"
-        },
-        "case": {
-            "owner": "test",
-            "agent": "ID-Andrew-Zoo",
-            "method": "log",
-            "level": "INFO",
-            "line": "176",
-            "thread": "Camel (camel-7) thread #2 - timer://oddball-actions-eclog",
-            "message": "eventName = oddballActionsLog, routeId = route9, breadcrumbId = ID-Andrew-Zoo-60717-1416481188818-6-343, stage = starting action extract for log activity",
-            "trace": "transformed by LogBase.incoming.json",
-            "routeId": "route9",
-            "breadcrumbId": "ID-Andrew-Zoo-60717-1416481188818-6-343",
-            "series": "60717-1416481188818-6-343",
-            "fingerprint": "org.apache.camel.util.CamelLogger#log:176",
-            "eventName": "oddballActionsLog",
-            "time": 1417096791779,
-            "class": "org.apache.camel.util.CamelLogger",
-            "remainder": "stage = starting action extract for log activity",
-            "timestamp": "27 Nov 2014 13:59:51.779"
-        },
-        "timestamp": "1417096795627",
-        "tags": [
-            "*odDball*",
-            "state.odDball",
-            "code.odDball"
-        ]
-    }
-]`
+	[
+	    {
+		"caseTime": {
+		    "display": "Thu Nov 27 13:59:50 GMT 2014",
+		    "hod": "13",
+		    "dow": "5"
+		},
+		"ruleSet": "LogBase",
+		"_id": "54772e5a6d9f13dcec9fd027",
+		"derived": {
+		    "code": "E",
+		    "state": "oddballCull"
+		},
+		"case": {
+		    "owner": "test",
+		    "agent": "ID-Andrew-Zoo",
+		    "method": "log",
+		    "level": "INFO",
+		    "line": "176",
+		    "thread": "Camel (camel-2) thread #0 - timer://cull-oddball",
+		    "message": "eventName = oddballCull, routeId = route1, breadcrumbId = ID-Andrew-Zoo-60717-1416481188818-1-343, agent = automation, culling start",
+		    "trace": "transformed by LogBase.incoming.json",
+		    "routeId": "route1",
+		    "breadcrumbId": "ID-Andrew-Zoo-60717-1416481188818-1-343",
+		    "series": "60717-1416481188818-1-343",
+		    "fingerprint": "org.apache.camel.util.CamelLogger#log:176",
+		    "eventName": "oddballCull",
+		    "time": 1417096790579,
+		    "class": "org.apache.camel.util.CamelLogger",
+		    "remainder": "agent = automation, culling start",
+		    "timestamp": "27 Nov 2014 13:59:50.579"
+		},
+		"timestamp": "1417096794632",
+		"tags": [
+		    "state.oddballCull",
+		    "code.E"
+		]
+	    },
+	    {
+		"caseTime": {
+		    "display": "Thu Nov 27 13:59:50 GMT 2014",
+		    "hod": "13",
+		    "dow": "5"
+		},
+		"ruleSet": "LogBase",
+		"_id": "54772e5a6d9f13dcec9fd029",
+		"derived": {
+		    "code": "E",
+		    "state": "oddballCull"
+		},
+		"case": {
+		    "owner": "test",
+		    "agent": "ID-Andrew-Zoo",
+		    "method": "log",
+		    "level": "INFO",
+		    "line": "176",
+		    "thread": "Camel (camel-2) thread #0 - timer://cull-oddball",
+		    "message": "eventName = oddballCull, routeId = route1, breadcrumbId = ID-Andrew-Zoo-60717-1416481188818-1-343, agent = automation, culling end",
+		    "trace": "transformed by LogBase.incoming.json",
+		    "routeId": "route1",
+		    "breadcrumbId": "ID-Andrew-Zoo-60717-1416481188818-1-343",
+		    "series": "60717-1416481188818-1-343",
+		    "fingerprint": "org.apache.camel.util.CamelLogger#log:176",
+		    "eventName": "oddballCull",
+		    "time": 1417096790586,
+		    "class": "org.apache.camel.util.CamelLogger",
+		    "remainder": "agent = automation, culling end",
+		    "timestamp": "27 Nov 2014 13:59:50.586"
+		},
+		"timestamp": "1417096794643",
+		"tags": [
+		    "state.oddballCull",
+		    "code.E"
+		]
+	    },
+	    {
+		"caseTime": {
+		    "display": "Thu Nov 27 13:59:51 GMT 2014",
+		    "hod": "13",
+		    "dow": "5"
+		},
+		"ruleSet": "LogBase",
+		"_id": "54772e5a6d9f13dcec9fd02b",
+		"derived": {
+		    "code": "odDball",
+		    "state": "odDball"
+		},
+		"case": {
+		    "owner": "test",
+		    "agent": "ID-Andrew-Zoo",
+		    "method": "log",
+		    "level": "INFO",
+		    "line": "176",
+		    "thread": "Camel (camel-5) thread #1 - timer://oddball-actions",
+		    "message": "eventName = oddballActions, routeId = route6, breadcrumbId = ID-Andrew-Zoo-60717-1416481188818-4-2053, stage = starting action extract",
+		    "trace": "transformed by LogBase.incoming.json",
+		    "routeId": "route6",
+		    "breadcrumbId": "ID-Andrew-Zoo-60717-1416481188818-4-2053",
+		    "series": "60717-1416481188818-4-2053",
+		    "fingerprint": "org.apache.camel.util.CamelLogger#log:176",
+		    "eventName": "oddballActions",
+		    "time": 1417096791539,
+		    "class": "org.apache.camel.util.CamelLogger",
+		    "remainder": "stage = starting action extract",
+		    "timestamp": "27 Nov 2014 13:59:51.539"
+		},
+		"timestamp": "1417096794659",
+		"tags": [
+		    "*odDball*",
+		    "state.odDball",
+		    "code.odDball"
+		]
+	    },
+	    {
+		"caseTime": {
+		    "display": "Thu Nov 27 13:59:51 GMT 2014",
+		    "hod": "13",
+		    "dow": "5"
+		},
+		"ruleSet": "LogBase",
+		"_id": "54772e5b6d9f13dcec9fd02d",
+		"derived": {
+		    "code": "odDball",
+		    "state": "odDball"
+		},
+		"case": {
+		    "owner": "test",
+		    "agent": "ID-Andrew-Zoo",
+		    "method": "log",
+		    "level": "INFO",
+		    "line": "176",
+		    "thread": "Camel (camel-7) thread #2 - timer://oddball-actions-eclog",
+		    "message": "eventName = oddballActionsLog, routeId = route9, breadcrumbId = ID-Andrew-Zoo-60717-1416481188818-6-343, stage = starting action extract for log activity",
+		    "trace": "transformed by LogBase.incoming.json",
+		    "routeId": "route9",
+		    "breadcrumbId": "ID-Andrew-Zoo-60717-1416481188818-6-343",
+		    "series": "60717-1416481188818-6-343",
+		    "fingerprint": "org.apache.camel.util.CamelLogger#log:176",
+		    "eventName": "oddballActionsLog",
+		    "time": 1417096791779,
+		    "class": "org.apache.camel.util.CamelLogger",
+		    "remainder": "stage = starting action extract for log activity",
+		    "timestamp": "27 Nov 2014 13:59:51.779"
+		},
+		"timestamp": "1417096795627",
+		"tags": [
+		    "*odDball*",
+		    "state.odDball",
+		    "code.odDball"
+		]
+	    }
+	]
 
 ####Aggregated
 Pushed through the episode aggregator, we get:
 
-`[
-    {
-        "owner": "log",
-        "duration": "1200",
-        "agent": "ID-Andrew-Zoo",
-        "firstTagTime": "1417096794632",
-        "series": "60717-1416481188818-1-343",
-        "stateCodes": "E0E0?0?X",
-        "startTime": "1417096790579",
-        "endTime": "1417096791779",
-        "lastTagTime": "1417096795627",
-        "states": [
-            "oddballCull",
-            "0s",
-            "oddballCull",
-            "0s",
-            "odDball",
-            "0s",
-            "odDball",
-            "2975s > timeout"
-        ],
-        "status": "closed"
-    }
-]`
+	[
+	    {
+		"owner": "log",
+		"duration": "1200",
+		"agent": "ID-Andrew-Zoo",
+		"firstTagTime": "1417096794632",
+		"series": "60717-1416481188818-1-343",
+		"stateCodes": "E0E0?0?X",
+		"startTime": "1417096790579",
+		"endTime": "1417096791779",
+		"lastTagTime": "1417096795627",
+		"states": [
+		    "oddballCull",
+		    "0s",
+		    "oddballCull",
+		    "0s",
+		    "odDball",
+		    "0s",
+		    "odDball",
+		    "2975s > timeout"
+		],
+		"status": "closed"
+	    }
+	]
 
 Note: 
 

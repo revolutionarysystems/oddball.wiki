@@ -217,6 +217,6 @@ Note:
 
 - The "states" array holds the sequence of states and the elapsed time between them
 
-- the "stateCodes" string is a summary of the sequence of states can be used as a "fingerprint" for the episode.  It consists of the statecodes, separated by single digits indicating the order of magnitude of the time lapse between events ("0" means 0 <= t < 10s, "1" means 10 <= t < 100s, etc).  It is straightforward to construct regular expressions to classify episodes using the stateCodes property
+- the "stateCodes" string is a summary of the sequence of states, and can be used as a "fingerprint" for the episode.  It consists of the statecodes, separated by single digits indicating the order of magnitude of the time lapse between events ("0" means 0 <= t < 10s, "1" means 10 <= t < 100s, etc). If the episode has ended the final character "X" is included. It is straightforward to construct regular expressions to classify episodes using the stateCodes property
 
 

@@ -9,7 +9,7 @@ Sending signals for processing by odDball:
 [[Incoming Datastreams]]
 
 Retrieving signals and derived datastreams
-[[odDball Query Interface]]
+[[odDball Query Retrieval]]
 
 
 [[odDball REST interface|Oddball REST Interface]]
